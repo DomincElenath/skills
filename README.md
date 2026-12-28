@@ -170,3 +170,11 @@ building your first LLM apps, plus a community of people building the same way.
 **→ [Join AI Builder Club](https://www.aibuilderclub.com/lp/loop-engineer?utm_source=github&utm_campaign=aibc-skills)**
 
 Built by [Jason Zhou](https://x.com/jasonzhou1993) (AI Jason).
+
+
+## Data Safety Warning
+Always back up your data before upgrading.
+Custom low-level operations carry corruption risk.
+Test all migrations in staging first.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
