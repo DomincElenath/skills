@@ -178,3 +178,10 @@ Custom low-level operations carry corruption risk.
 Test all migrations in staging first.
 ## License
 [![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
+
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
